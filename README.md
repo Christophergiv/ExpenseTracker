@@ -53,7 +53,7 @@ The goal of this application is to help users develop better spending habits by 
 
 ## Wireframes
 
-To be added.
+[View ExpenseTracker Wireframes](wireframes/wireframe.pdf)
 
 ## Project Type
 
