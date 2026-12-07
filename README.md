@@ -50,6 +50,16 @@ Displays recorded expenses for a selected month. Users can navigate between mont
 
 Allows users to modify the information of an existing expense and save their changes.
 
+## Application Screenshots
+
+| Dashboard | Add Expense |
+|:---:|:---:|
+| <img src="screenshots/dashboard.png" width="250"> | <img src="screenshots/add-expense.png" width="250"> |
+
+| Expense History | Edit Expense |
+|:---:|:---:|
+| <img src="screenshots/expense-history.png" width="250"> | <img src="screenshots/edit-expense.png" width="250"> |
+
 ## Technologies Used
 
 - Swift
